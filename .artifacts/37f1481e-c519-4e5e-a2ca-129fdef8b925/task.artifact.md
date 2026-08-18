@@ -1,0 +1,6 @@
+- [x] Refine Layout (Borders and Bars)
+    - [x] Update `MainActivity.kt` for cleaner edge-to-edge
+    - [x] Optimize `CustomBottomBar.kt` (reduce height and FAB size)
+    - [x] Fix `DashboardScreen.kt` header height and padding
+- [x] Verify UI on Android
+- [x] Update Walkthrough
